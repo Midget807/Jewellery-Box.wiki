@@ -5,4 +5,5 @@
 ![Full Open](https://github.com/user-attachments/assets/1c764882-124e-4ca1-a0ce-e9a2eae233c9)
 ![Icon](https://github.com/user-attachments/assets/06c87baf-d2a8-4bd9-9f32-eb1cf1d5be80)
 ![Full Crafting](https://github.com/user-attachments/assets/b24ed4af-dfe5-449a-ba5b-af67b6bfe318)
-
+![Half Crafting](https://github.com/user-attachments/assets/1e7665d4-9c34-49dc-9b6f-d56ef5226351)
+![Quarter Crafting](https://github.com/user-attachments/assets/8d1a4384-f8a8-46c3-9139-c39030f1fae7)

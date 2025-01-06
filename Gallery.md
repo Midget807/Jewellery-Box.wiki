@@ -2,4 +2,5 @@
 ![Full Display](https://github.com/user-attachments/assets/72f60e3d-56df-46f8-83fa-329877919d55)
 ![Half Display](https://github.com/user-attachments/assets/a8c5aeb0-dc1f-440f-9db1-9c5a55a0ef70)
 ![Quarter Display](https://github.com/user-attachments/assets/6ff60ac6-02e5-4716-bd5d-610ab8a000bb)
+![Full Open](https://github.com/user-attachments/assets/1c764882-124e-4ca1-a0ce-e9a2eae233c9)
 
